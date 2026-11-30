@@ -83,7 +83,7 @@ modules and the shared executor.
 
 ```toml
 [dependencies]
-extrema_infra = { version = "0.6.0", features = ["lob_clients"] }
+extrema_infra = { version = "0.7", features = ["lob_clients"] }
 extrema_guard = "0.2.0"
 ```
 
