@@ -1,12 +1,11 @@
 [package]
 name = "extrema_guard"
-version = "0.2.0"
+version = "0.2.1"
 edition = "2024"
 readme = "README.md"
 license = "Apache-2.0"
 description = "Composable guard strategy modules built on extrema_infra."
 repository = "https://github.com/Lqz13Th/extrema_guard"
-homepage = "https://github.com/Lqz13Th/extrema_guard"
 documentation = "https://docs.rs/extrema_guard"
 keywords = ["crypto", "trading", "risk-management", "order-management"]
 categories = ["finance"]
@@ -27,10 +26,10 @@ path = "examples/guard_custom_template.rs"
 all-features = true
 
 [dependencies]
-extrema_infra = { version = "0.6.0", features = ["lob_clients"] }
-rustls = { version = "0.23.45", features = ["aws-lc-rs"] }
+extrema_infra = { version = "0.7.0", features = ["lob_clients"] }
+rustls = { version = "0.23.46", features = ["aws-lc-rs"] }
 serde = { version = "1.0.229", features = ["derive"] }
-tokio = { version = "1.53.2", features = ["full"] }
-toml = "1.1.5"
+tokio = { version = "1.54.1", features = ["full"] }
+toml = "1.2.3"
 tracing = "0.1.44"
 tracing-subscriber = "0.3.23"
